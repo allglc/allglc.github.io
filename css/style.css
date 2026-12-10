@@ -104,15 +104,6 @@ h2 {
     margin-bottom: 1rem;
 }
 
-.review-list {
-    list-style: disc;
-    padding-left: 1.5rem;
-}
-
-.review-list li {
-    margin-bottom: 0.25rem;
-}
-
 .award {
     color: var(--secondary-color);
     font-weight: 600;
